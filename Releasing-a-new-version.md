@@ -1,7 +1,7 @@
 - [ ] Grunt for assets
 - [ ] Update .pot file
 - [ ] Bump version in readme.txt, 
-- [ ] Bump version inphp file header
+- [ ] Bump version in php file header
 - [ ] Bump version in AWS meta global
 - [ ] Update changelog with commits for this version
 - [ ] Merge branch into `master` 
