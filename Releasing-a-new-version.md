@@ -3,6 +3,8 @@
 - [ ] Bump version in readme.txt, 
 - [ ] Bump version in php file header
 - [ ] Bump version in AWS meta global
+- [ ] Update required version of Amazon Web Services (`$aws_plugin_version_required`) where necessary 
+- [ ] Update version of supported addons where necessary in AWS meta global
 - [ ] Update changelog with commits for this version
 - [ ] Merge branch into `master` 
 - [ ] Merge branch into `develop`
