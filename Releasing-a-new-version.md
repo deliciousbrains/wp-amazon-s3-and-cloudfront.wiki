@@ -1,4 +1,3 @@
-- [ ] Update release notes
 - [ ] Grunt for assets
 - [ ] Update .pot file
 - [ ] Bump version in readme.txt, 
