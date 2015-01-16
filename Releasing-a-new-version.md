@@ -1,5 +1,7 @@
 - [ ] Grunt for assets
 - [ ] Update .pot file
+- [ ] Load .pot file into translate.deliciousbrains.com
+- [ ] Download translations from translate.deliciousbrains.com
 - [ ] Bump version in readme.txt, 
 - [ ] Bump version in php file header
 - [ ] Bump version in AWS meta global
